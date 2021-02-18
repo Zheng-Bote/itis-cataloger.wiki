@@ -12,3 +12,12 @@ Die Entwicklungs-Version dieses Programms wird kostenlos und ohne Gegenleistung 
 * Linux
 * Windows 10
 
+## Screenshots:
+![](https://github.com/Zheng-Bote/itis-cataloger/blob/main/Img/Ablauf.png)
+![](https://github.com/Zheng-Bote/itis-cataloger/blob/main/Img/Verarbeitung.png)
+![](https://github.com/Zheng-Bote/itis-cataloger/blob/main/Img/01.png)
+![](https://github.com/Zheng-Bote/itis-cataloger/blob/main/Img/02.png)
+![](https://github.com/Zheng-Bote/itis-cataloger/blob/main/Img/03.png)
+![](https://github.com/Zheng-Bote/itis-cataloger/blob/main/Img/04.png)
+![](https://github.com/Zheng-Bote/itis-cataloger/blob/main/Img/05.png)
+
